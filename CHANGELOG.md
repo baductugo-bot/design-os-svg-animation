@@ -2,6 +2,14 @@
 
 All notable changes to `design-os-svg-animation` are documented in this file.
 
+## Unreleased
+
+### Fixed
+- Removed `knowledge/motion-prompts`, a link into a folder of the author's machine. It was dead everywhere else, and a plugin install drops it. Nothing in the repo reads it.
+
+### Added
+- `scripts/self_check.py` fails when a link leaves the repository.
+
 ## [1.0.0] - 2026-10-14
 
 ### Added
